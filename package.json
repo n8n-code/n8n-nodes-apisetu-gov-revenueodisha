@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-apisetu-gov-revenueodisha",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Odisha Revenue Dept provides registered deed copies (2010+) and RoR.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-apisetu-gov-revenueodisha",
